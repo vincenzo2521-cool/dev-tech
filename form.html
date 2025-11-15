@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>form collection website</title>
+        <link rel="stylesheet" href="form.css">
+    </head>
+    <body>
+        <div>
+            <form id="myform" method post>
+                <fieldset>
+                    <legend>please fill out this form</legend>
+                    <input type="text" name="name" placeholder="name" required>
+                    <input type="email" name="email" placeholder="email" required>
+                    <input type="text" name="feedback" placeholder="feedback" required>
+                    <button type="submit">submit</button>
+                </fieldset>
+            </form>
+         
+        </div>
+           <p id="msg"></p>
+    </body>
+    <script>
+        const msg= document.getElementById('msg');
+        const form= document.getElementById('myform');
+        addEventListener('submit', function(e){
+            e.preventDefault();
+            msg.textContent='Thank You for your feedback';
+            form.style.display= 'none';
+        })
+      
+    </script>
+</html>

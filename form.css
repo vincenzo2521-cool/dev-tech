@@ -1,0 +1,5 @@
+input{display: block}
+div{display: flex;
+width: 30%;}
+form{width: 100%; background-color: turquoise; }
+p{font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
